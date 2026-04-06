@@ -1,0 +1,52 @@
+html {
+    font-size: 1rem;
+}
+
+body {
+    background-color:#83713f;
+    text-align: center;
+}
+
+div {
+    text-align: left;
+}
+
+@font-face {
+    font-family: GravitasOne;
+    src: url(font/GravitasOne-Regular.ttf);
+    
+}
+
+#main {
+    font-family: GravitasOne;
+    text-transform:uppercase;
+    color: #402a0a;
+}
+.heading {
+    font-family: GravitasOne;
+    color: #402a0a;
+    text-decoration: underline;
+    text-decoration-style: double;
+}
+p {
+    color: #1c1203;
+    font-family:monospace;
+    font-size: larger;
+    line-height: normal;
+    /* text-decoration: underline; */
+}
+ul {
+    color: #402a0a;
+    font-family: monospace;
+    font-size: larger;
+    text-transform: capitalize;
+}
+
+button {
+    background-color: #1c1203;
+    color: white;
+    font-size: 20px;
+}
+button:hover {
+    background-color: #402a0a;
+}
